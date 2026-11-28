@@ -1,0 +1,48 @@
+================================================================================
+  SAMPATH FOOD CITY - SALES ANALYSIS REPORT
+================================================================================
+  Generated: 2026-08-09 22:31:33
+================================================================================
+
+
+📊 BESTSELLER ANALYSIS
+----------------------------------------
+Summary: Top product: Fish with 3192.00 in sales
+
+Top Products:
+  1. Fish: $3,192.00
+  2. Beef: $2,550.00
+  3. Chicken: $2,304.00
+  4. Yogurt: $1,748.00
+  5. Cereal: $1,405.00
+  6. Bread: $870.00
+  7. Cheese: $837.50
+  8. Milk: $480.00
+  9. Banana: $316.50
+  10. Apple: $288.00
+
+📊 REGIONAL ANALYSIS
+----------------------------------------
+Summary: Best region: Matara
+
+Regional Performance:
+  Matara: $5,393.50 (38.5%)
+  Kalutara: $3,807.00 (27.2%)
+  Colombo: $3,211.00 (22.9%)
+  Galle: $1,579.50 (11.3%)
+
+📊 CUSTOMER ANALYSIS
+----------------------------------------
+Summary: Analyzed 388 customers across 500 transactions
+
+Customer Segments:
+  Low: 0 customers, $0.00 total, $0.00 avg
+  Medium: 0 customers, $0.00 total, $0.00 avg
+
+📊 PRODUCT ANALYSIS
+----------------------------------------
+Summary: Analyzed 10 products
+
+================================================================================
+  End of Report
+================================================================================

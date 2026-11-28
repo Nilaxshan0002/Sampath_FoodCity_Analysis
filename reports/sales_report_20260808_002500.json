@@ -1,0 +1,194 @@
+{
+  "title": "Sampath Food City Sales Analysis Report",
+  "generated": "2026-08-08T00:25:00.305333",
+  "results": {
+    "bestseller": {
+      "name": "bestseller",
+      "description": "Identifies top-selling products and their contribution to total sales",
+      "top_products": {
+        "Fish": {
+          "sum": 3192.0,
+          "mean": 70.93333333333334,
+          "count": 45
+        },
+        "Beef": {
+          "sum": 2550.0,
+          "mean": 57.95454545454545,
+          "count": 44
+        },
+        "Chicken": {
+          "sum": 2304.0,
+          "mean": 47.02040816326531,
+          "count": 49
+        },
+        "Yogurt": {
+          "sum": 1748.0,
+          "mean": 25.705882352941178,
+          "count": 68
+        },
+        "Cereal": {
+          "sum": 1405.0,
+          "mean": 27.54901960784314,
+          "count": 51
+        },
+        "Bread": {
+          "sum": 870.0,
+          "mean": 18.51063829787234,
+          "count": 47
+        },
+        "Cheese": {
+          "sum": 837.5,
+          "mean": 15.227272727272727,
+          "count": 55
+        },
+        "Milk": {
+          "sum": 480.0,
+          "mean": 10.666666666666666,
+          "count": 45
+        },
+        "Banana": {
+          "sum": 316.5,
+          "mean": 7.193181818181818,
+          "count": 44
+        },
+        "Apple": {
+          "sum": 288.0,
+          "mean": 5.538461538461538,
+          "count": 52
+        }
+      },
+      "top_product": "Fish",
+      "total_products": 10,
+      "top_10_contribution": 100.0,
+      "summary": "Top product: Fish with 3192.00 in sales"
+    },
+    "regional": {
+      "name": "regional",
+      "description": "Analyzes sales performance across different regions",
+      "regional_data": {
+        "Matara": {
+          "total_sales": 5393.5,
+          "avg_sales": 27.8,
+          "transaction_count": 194,
+          "total_quantity": 1147,
+          "market_share": 38.55
+        },
+        "Kalutara": {
+          "total_sales": 3807.0,
+          "avg_sales": 27.39,
+          "transaction_count": 139,
+          "total_quantity": 785,
+          "market_share": 27.21
+        },
+        "Colombo": {
+          "total_sales": 3211.0,
+          "avg_sales": 29.19,
+          "transaction_count": 110,
+          "total_quantity": 624,
+          "market_share": 22.95
+        },
+        "Galle": {
+          "total_sales": 1579.5,
+          "avg_sales": 27.71,
+          "transaction_count": 57,
+          "total_quantity": 335,
+          "market_share": 11.29
+        }
+      },
+      "best_region": "Matara",
+      "worst_region": "Galle",
+      "region_count": 4,
+      "total_sales": 13991.0,
+      "summary": "Best region: Matara"
+    },
+    "customer": {
+      "name": "customer",
+      "description": "Analyzes customer buying patterns and spending behavior",
+      "total_customers": 388,
+      "total_transactions": 500,
+      "avg_spent": 27.982,
+      "segments": {
+        "Low": {
+          "('total_spent', 'count')": 366,
+          "('total_spent', 'sum')": 11190.5,
+          "('total_spent', 'mean')": 30.58
+        },
+        "Medium": {
+          "('total_spent', 'count')": 22,
+          "('total_spent', 'sum')": 2800.5,
+          "('total_spent', 'mean')": 127.3
+        }
+      },
+      "summary": "Analyzed 388 customers across 500 transactions"
+    },
+    "product": {
+      "name": "product",
+      "description": "Analyzes product sales performance and trends",
+      "top_performers": {
+        "Fish": {
+          "total_sales": 3192.0,
+          "avg_sale": 70.93,
+          "transaction_count": 45,
+          "total_quantity": 266
+        },
+        "Beef": {
+          "total_sales": 2550.0,
+          "avg_sale": 57.95,
+          "transaction_count": 44,
+          "total_quantity": 255
+        },
+        "Chicken": {
+          "total_sales": 2304.0,
+          "avg_sale": 47.02,
+          "transaction_count": 49,
+          "total_quantity": 288
+        },
+        "Yogurt": {
+          "total_sales": 1748.0,
+          "avg_sale": 25.71,
+          "transaction_count": 68,
+          "total_quantity": 437
+        },
+        "Cereal": {
+          "total_sales": 1405.0,
+          "avg_sale": 27.55,
+          "transaction_count": 51,
+          "total_quantity": 281
+        },
+        "Bread": {
+          "total_sales": 870.0,
+          "avg_sale": 18.51,
+          "transaction_count": 47,
+          "total_quantity": 290
+        },
+        "Cheese": {
+          "total_sales": 837.5,
+          "avg_sale": 15.23,
+          "transaction_count": 55,
+          "total_quantity": 335
+        },
+        "Milk": {
+          "total_sales": 480.0,
+          "avg_sale": 10.67,
+          "transaction_count": 45,
+          "total_quantity": 240
+        },
+        "Banana": {
+          "total_sales": 316.5,
+          "avg_sale": 7.19,
+          "transaction_count": 44,
+          "total_quantity": 211
+        },
+        "Apple": {
+          "total_sales": 288.0,
+          "avg_sale": 5.54,
+          "transaction_count": 52,
+          "total_quantity": 288
+        }
+      },
+      "total_products": 10,
+      "total_sales": 13991.0,
+      "summary": "Analyzed 10 products"
+    }
+  }
+}
